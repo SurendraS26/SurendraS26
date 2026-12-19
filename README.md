@@ -13,6 +13,6 @@
  
 
 [swtpm-arch]: https://hub.docker.com/r/surendras26/swtpm-arch
-[gmail]: surendrasonusep26@gmail.com
+[gmail]: mailto:surendrasonusep26@gmail.com
 [tryhackme]: https://tryhackme.com/p/SurendraS26
 [linkedin]: https://linkedin.com/in/SurendraS26
